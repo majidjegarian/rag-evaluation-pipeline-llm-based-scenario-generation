@@ -1,0 +1,59 @@
+LLM Evaluation Report
+Generated: 2025-12-22T12:09:58.389447
+Model: llama3.1:latest
+Retriever: MMR_1 (k=5)
+
+================================================================================
+                    LLM EVALUATION SUMMARY REPORT
+================================================================================
+
+OVERVIEW
+----------------------------------------
+  Total Questions:        300
+  Successful Evaluations: 300
+  Failed Evaluations:     0
+  Success Rate:           100.0%
+
+CORRECTNESS METRICS (Token F1)
+----------------------------------------
+  Mean F1:     0.4364
+  Std Dev:     0.2194
+  Median:      0.4536
+
+HALLUCINATION METRICS
+----------------------------------------
+  Mean Score:  0.1329
+  Std Dev:     0.2863
+  Median:      0.0000
+  (Lower is better - 0.0 = fully faithful)
+
+PERFORMANCE
+----------------------------------------
+  Avg Generation Time: 1.54s
+  Total Runtime:       7.7 min
+
+BREAKDOWN BY SOURCE MODEL
+----------------------------------------
+  deepseek-r1:7b:
+    Correctness F1:  0.3429
+    Hallucination:   0.1774
+  llama3.1:latest:
+    Correctness F1:  0.4586
+    Hallucination:   0.1489
+  mistral:latest:
+    Correctness F1:  0.5076
+    Hallucination:   0.0723
+
+BREAKDOWN BY DIFFICULTY
+----------------------------------------
+  L1:
+    Correctness F1:  0.4808
+    Hallucination:   0.0826
+  L2:
+    Correctness F1:  0.4299
+    Hallucination:   0.1347
+  L3:
+    Correctness F1:  0.3972
+    Hallucination:   0.1827
+
+================================================================================

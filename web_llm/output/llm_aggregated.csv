@@ -1,0 +1,8 @@
+aggregation_type,aggregation_value,count,correctness_f1_mean,correctness_f1_std,correctness_f1_median,faithfulness_mean,faithfulness_std,hallucination_score_mean,hallucination_score_std,hallucination_score_median,generation_time_mean,generation_time_sum
+overall,all,300,0.4364,0.2198,0.4536,0.8671,0.2868,0.1329,0.2868,0.0,1.5447,463.421
+by_source_model,deepseek-r1:7b,100,0.3429,0.1911,0.3658,0.8226,0.3429,0.1774,0.3429,0.0,1.6317,163.1677
+by_source_model,llama3.1:latest,100,0.4586,0.2241,0.4665,0.8511,0.3054,0.1489,0.3054,0.0,1.5153,151.5293
+by_source_model,mistral:latest,100,0.5076,0.2115,0.501,0.9277,0.1778,0.0723,0.1778,0.0,1.4872,148.724
+by_difficulty,L1,102,0.4808,0.2526,0.476,0.9174,0.2485,0.0826,0.2485,0.0,1.0997,112.167
+by_difficulty,L2,99,0.4299,0.2017,0.4386,0.8653,0.2869,0.1347,0.2869,0.0,1.428,141.3743
+by_difficulty,L3,99,0.3972,0.1931,0.4367,0.8173,0.316,0.1827,0.316,0.0,2.12,209.8797

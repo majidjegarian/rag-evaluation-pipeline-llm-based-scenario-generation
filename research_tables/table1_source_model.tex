@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\caption{Retriever performance by source model. Values are means with standard deviations.}
+\begin{tabular}{llccc}
+\toprule
+Question source model & Retriever & Recall@5 & F1@5 & Diversity \\
+\midrule
+\multirow{4}{*}{deepseek-r1:7b} & MMR ($\lambda=0$) & $0.5080 \pm 0.4145$ & $0.2214 \pm 0.1452$ & $0.6269 \pm 0.0781$ \\
+ & MMR ($\lambda=0.5$) & $0.6572 \pm 0.3821$ & $0.2924 \pm 0.1481$ & $0.5880 \pm 0.0870$ \\
+ & MMR ($\lambda=1$) & $0.7451 \pm 0.3654$ & $0.3471 \pm 0.1835$ & $0.4297 \pm 0.0944$ \\
+ & VRSD ($\alpha=1$) & $0.7501 \pm 0.3654$ & $0.3465 \pm 0.1838$ & $0.4307 \pm 0.0937$ \\
+\midrule
+\multirow{4}{*}{llama3.1:latest} & MMR ($\lambda=0$) & $0.5283 \pm 0.4062$ & $0.2317 \pm 0.1363$ & $0.6174 \pm 0.0799$ \\
+ & MMR ($\lambda=0.5$) & $0.6867 \pm 0.3728$ & $0.3120 \pm 0.1632$ & $0.5677 \pm 0.0951$ \\
+ & MMR ($\lambda=1$) & $0.8117 \pm 0.3122$ & $0.3805 \pm 0.1792$ & $0.4221 \pm 0.1033$ \\
+ & VRSD ($\alpha=1$) & $0.8117 \pm 0.3111$ & $0.3805 \pm 0.1786$ & $0.4221 \pm 0.1029$ \\
+\midrule
+\multirow{4}{*}{mistral:latest} & MMR ($\lambda=0$) & $0.5003 \pm 0.4301$ & $0.2130 \pm 0.1524$ & $0.6221 \pm 0.0627$ \\
+ & MMR ($\lambda=0.5$) & $0.6288 \pm 0.4032$ & $0.2747 \pm 0.1533$ & $0.5824 \pm 0.0717$ \\
+ & MMR ($\lambda=1$) & $0.7747 \pm 0.3500$ & $0.3657 \pm 0.1972$ & $0.4293 \pm 0.0815$ \\
+ & VRSD ($\alpha=1$) & $0.7757 \pm 0.3515$ & $0.3637 \pm 0.1987$ & $0.4250 \pm 0.0786$ \\
+\bottomrule
+\end{tabular}
+\end{table}

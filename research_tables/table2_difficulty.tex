@@ -1,0 +1,27 @@
+\begin{table}[htbp]
+\centering
+\caption{Retriever performance by difficulty. Values are means with standard deviations.}
+\begin{tabular}{lccc}
+\toprule
+Retriever & Recall@5 & F1@5 & Diversity \\
+\midrule
+\multicolumn{4}{l}{\textbf{L1 -- Easy}} \\
+MMR ($\lambda=0$) & $0.5882 \pm 0.4946$ & $0.1961 \pm 0.1649$ & $0.6343 \pm 0.0730$ \\
+MMR ($\lambda=0.5$) & $0.7255 \pm 0.4470$ & $0.2418 \pm 0.1490$ & $0.5922 \pm 0.0921$ \\
+MMR ($\lambda=1$) & $0.8333 \pm 0.3745$ & $0.2778 \pm 0.1248$ & $0.4306 \pm 0.0938$ \\
+VRSD ($\alpha=1$) & $0.8333 \pm 0.3733$ & $0.2778 \pm 0.1244$ & $0.4306 \pm 0.0935$ \\
+\midrule
+\multicolumn{4}{l}{\textbf{L2 -- Medium}} \\
+MMR ($\lambda=0$) & $0.6465 \pm 0.4263$ & $0.2460 \pm 0.1450$ & $0.6247 \pm 0.0737$ \\
+MMR ($\lambda=0.5$) & $0.7949 \pm 0.3511$ & $0.3072 \pm 0.1279$ & $0.5876 \pm 0.0849$ \\
+MMR ($\lambda=1$) & $0.8769 \pm 0.2808$ & $0.3535 \pm 0.1316$ & $0.4357 \pm 0.0906$ \\
+VRSD ($\alpha=1$) & $0.8744 \pm 0.2822$ & $0.3515 \pm 0.1306$ & $0.4339 \pm 0.0902$ \\
+\midrule
+\multicolumn{4}{l}{\textbf{L3 -- Hard}} \\
+MMR ($\lambda=0$) & $0.2997 \pm 0.1543$ & $0.2247 \pm 0.1157$ & $0.6070 \pm 0.0729$ \\
+MMR ($\lambda=0.5$) & $0.4456 \pm 0.2304$ & $0.3342 \pm 0.1728$ & $0.5568 \pm 0.0742$ \\
+MMR ($\lambda=1$) & $0.6195 \pm 0.3123$ & $0.4646 \pm 0.2342$ & $0.4147 \pm 0.0949$ \\
+VRSD ($\alpha=1$) & $0.6246 \pm 0.3149$ & $0.4684 \pm 0.2362$ & $0.4128 \pm 0.0924$ \\
+\bottomrule
+\end{tabular}
+\end{table}
