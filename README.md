@@ -4,7 +4,7 @@ Benchmark results, dashboards and thesis figures for the [RAG pipeline for LLM-b
 
 ## About the PhD thesis
 
-This repository is a component of my PhD thesis at the Institute of Product Engineering (IPEK), Karlsruhe Institute of Technology (KIT). The thesis develops an end-to-end framework that uses large language models to turn a natural-language request into a simulation-ready driving scenario for validating automated vehicles. A chatbot passes the request to the **Scenario Designer**, which creates an abstract scenario. The **Scenario Developer**, an AI agent that combines chain-of-thought reasoning with retrieval from the standard, refines it into a concrete scenario. The **Scenario Compiler** writes ASAM OpenSCENARIO and OpenDRIVE files. A retrieval-augmented generation (RAG) subsystem supplies the standard-specific knowledge. The approach is published in the IAVVC 2025 paper listed under [Citation](#citation).
+This repository is a component of my PhD thesis at the Institute of Product Engineering (IPEK), Karlsruhe Institute of Technology (KIT). The thesis develops an end-to-end framework that uses large language models to turn a natural-language request into a simulation-ready driving scenario for validating automated vehicles. A chatbot passes the request to the **Scenario Designer**, which creates an abstract scenario. The **Scenario Developer**, an AI agent that combines chain-of-thought reasoning with retrieval from the standard, refines it into a concrete scenario. The **Scenario Compiler** writes ASAM OpenSCENARIO and OpenDRIVE files. A retrieval-augmented generation (RAG) subsystem supplies the standard-specific knowledge. The framework and the Scenario Developer are published at IAVVC 2025, and the Scenario Compiler at SII 2026 (see [Publications](#publications)).
 
 ![Framework overview](docs/images/framework_overview.png)
 
@@ -97,15 +97,30 @@ python scripts/merge_mmr.py
 python -m unittest
 ```
 
-## Citation
+## Publications
+
+The thesis framework is described in the following papers. If you use this work, please cite them.
+
+- M. Jegarian, S. Hanifehbakkheyrabadi, J. Freyer, K. Bause and T. Düser, "Integrating RAG and Reasoning for the Realization of a Concrete Driving Scenario within an LLM-Based Framework," *2025 IEEE International Automated Vehicle Validation Conference (IAVVC)*, 2025. [doi:10.1109/IAVVC61942.2025.11219551](https://doi.org/10.1109/IAVVC61942.2025.11219551)
+- M. Jegarian, A. K. Esfahani, K. Bause and T. Düser, "A LLM-Assisted Compiler for Generating Standard-Compliant Driving Scenarios from Natural Language," *2026 IEEE/SICE International Symposium on System Integration (SII)*, pp. 1161–1167, 2026. [doi:10.1109/SII64115.2026.11404441](https://doi.org/10.1109/SII64115.2026.11404441)
 
 ```bibtex
 @inproceedings{jegarian2025rag,
   title     = {Integrating RAG and Reasoning for the Realization of a Concrete Driving Scenario within an LLM-Based Framework},
   author    = {Jegarian, Majid and Hanifehbakkheyrabadi, Shahrzad and Freyer, Jonas and Bause, Katharina and D{\"u}ser, Tobias},
   booktitle = {2025 IEEE International Automated Vehicle Validation Conference (IAVVC)},
+  pages     = {1--8},
   year      = {2025},
   doi       = {10.1109/IAVVC61942.2025.11219551}
+}
+
+@inproceedings{jegarian2026compiler,
+  title     = {A LLM-Assisted Compiler for Generating Standard-Compliant Driving Scenarios from Natural Language},
+  author    = {Jegarian, Majid and Esfahani, Amir K. and Bause, Katharina and D{\"u}ser, Tobias},
+  booktitle = {2026 IEEE/SICE International Symposium on System Integration (SII)},
+  pages     = {1161--1167},
+  year      = {2026},
+  doi       = {10.1109/SII64115.2026.11404441}
 }
 ```
 
