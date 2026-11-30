@@ -1,5 +1,5 @@
 [project]
-name = "asam-rag-evaluation"
+name = "rag-evaluation-pipeline-llm-based-scenario-generation"
 version = "1.0.0"
 description = "Benchmark results and dashboards for the ASAM OpenSCENARIO RAG pipeline"
 readme = "README.md"
